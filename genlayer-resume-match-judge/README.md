@@ -35,3 +35,9 @@ Communication clarity 10. Bands: 75+ interview, 50–74 maybe, under 50 pass.
 3. Borderline: junior developer with relevant projects but thin experience → expect maybe; appeal with project evidence should be re-judged.
 
 Built by rayxxdd0690 for the GenLayer Portal Builder program (Season 2).
+
+## Deployment (GenLayer Studio testnet, chain 61999)
+
+- Contract address: 0xf6217F703f30a44c22e9ff2EB7B27aD59Ecb2055
+- Deployment tx: 0xf42615f7a9cf4de5cad462023df5e6700f87468659e504b21ca900f763a3e4b8
+- Explorer: https://explorer-studio.genlayer.com/address/0xf6217F703f30a44c22e9ff2EB7B27aD59Ecb2055
