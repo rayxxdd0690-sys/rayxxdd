@@ -41,3 +41,10 @@ Built by rayxxdd0690 for the GenLayer Portal Builder program (Season 2).
 - Contract address: 0xf6217F703f30a44c22e9ff2EB7B27aD59Ecb2055
 - Deployment tx: 0xf42615f7a9cf4de5cad462023df5e6700f87468659e504b21ca900f763a3e4b8
 - Explorer: https://explorer-studio.genlayer.com/address/0xf6217F703f30a44c22e9ff2EB7B27aD59Ecb2055
+
+## Live test results (2026-12-08)
+
+1. Strong match (Li Wei, backend engineer vs Senior Backend Engineer JD): **score 95, verdict `interview`** — full skills/achievements credit, minor deduction for unstated architectural scope.
+2. Weak match (Wang Fang, retail sales vs same JD): **score 8, verdict `pass`** — skills 0/40, experience 0/30, achievements 0/20 (unquantified), clarity 8/10.
+
+Both verdicts were produced by validator consensus on Studio testnet and read back via `get_last_verdict`.
